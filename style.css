@@ -1,0 +1,18 @@
+.highlight{
+    color: purple;
+    background-color: aqua;
+    font-size: 20px;
+}
+
+.active-btn{
+    width: 100px;
+    height: 35px;
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+    border: none;
+}
+.dark-mode{
+    background-color: black;
+    color: white;
+}
